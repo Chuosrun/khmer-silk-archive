@@ -8,33 +8,33 @@ const styles = {
   },
   kicker: {
     fontFamily: "'Courier New', monospace",
-    color: "#2EE6A8",
+    color: "#0FA3B1",
     fontSize: 14,
     letterSpacing: 1,
   },
   title: {
-    fontSize: 48,
+    fontSize: 64,
     fontWeight: 700,
     margin: "16px 0 12px",
     lineHeight: 1.1,
   },
   description: {
     fontSize: 18,
-    color: "#97A1B3",
+    color: "#000000",
     lineHeight: 1.6,
     margin: 0,
   },
   card: {
     marginTop: 48,
     padding: 24,
-    backgroundColor: "#1C222C",
+    backgroundColor: "#ffffff",
     border: "1px solid #2E3644",
     borderRadius: 10,
   },
   cardLabel: {
     fontFamily: "'Courier New', monospace",
     fontSize: 12,
-    color: "#97A1B3",
+    color: "#000000",
     margin: 0,
   },
   cardValue: {
@@ -44,15 +44,15 @@ const styles = {
   count: {
     fontFamily: "'Courier New', monospace",
     fontSize: 14,
-    color: "#2EE6A8",
+    color: "#0FA3B1",
     marginTop: 48,
   },
   footer: {
     marginTop: 64,
     paddingTop: 24,
     borderTop: "1px solid #2E3644",
-    fontSize: 13,
-    color: "#5A6373",
+    fontSize: 23,
+    color: "#000000",
   },
 };
 
@@ -71,13 +71,22 @@ export default function Home() {
         <p style={styles.cardLabel}>SOURCE</p>
         <p style={styles.cardValue}>{collection.source}</p>
       </div>
+      <div style={styles.card}>
+        <p style={styles.cardLabel}>PROVINCE</p>
+        <p style={styles.cardValue}>{collection.province}</p>
+      </div>
 
       <p style={styles.count}>entries in the archive: 0 (for now)</p>
 
       <footer style={styles.footer}>
-        Built in ICT 340 — Vibe Coding, American University of Phnom Penh, Fall
-        2026. This archive is under construction all semester. Come back in
-        December.
+        <p>
+          This archive documents Khmer silk knowledge from weavers, families,
+          and workshops across Cambodia.
+        </p>
+        <p style={{ marginTop: "6px" }}>
+          Built in ICT 340 at AUPP, Fall 2026, as a living record of technique,
+          memory, and craft.
+        </p>
       </footer>
     </main>
   );
