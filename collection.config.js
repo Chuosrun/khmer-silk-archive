@@ -18,6 +18,9 @@ const collection = {
 
   // Where does your knowledge come from? A person, a place, a community.
   source: "Silk Island Community, Cambodia",
+
+  // Which province is central to this archive's fieldwork and stories?
+  province: "Kampot",
 };
 
 export default collection;
