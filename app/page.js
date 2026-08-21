@@ -20,21 +20,21 @@ const styles = {
   },
   description: {
     fontSize: 18,
-    color: "#000000",
+    color: "#b0b8c4",
     lineHeight: 1.6,
     margin: 0,
   },
   card: {
     marginTop: 48,
     padding: 24,
-    backgroundColor: "#ffffff",
+    backgroundColor: "#1a2129",
     border: "1px solid #2E3644",
     borderRadius: 10,
   },
   cardLabel: {
     fontFamily: "'Courier New', monospace",
     fontSize: 12,
-    color: "#000000",
+    color: "#8892a0",
     margin: 0,
   },
   cardValue: {
@@ -52,7 +52,7 @@ const styles = {
     paddingTop: 24,
     borderTop: "1px solid #2E3644",
     fontSize: 23,
-    color: "#000000",
+    color: "#8892a0",
   },
 };
 

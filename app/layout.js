@@ -11,8 +11,8 @@ export default function RootLayout({ children }) {
       <body
         style={{
           margin: 0,
-          backgroundColor: "#f8fafc",
-          color: "#1f2937",
+          backgroundColor: "#0f1419",
+          color: "#e8eaed",
           fontFamily: "Georgia, 'Times New Roman', serif",
           minHeight: "100vh",
         }}
